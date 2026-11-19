@@ -4,7 +4,7 @@ using namespace std;
 void solve(int n,int x, vector<int>& nums) {
     int min_vol = -1;
     int val=1;
-    while(true){
+    while(val <= 2*x){
         int k =0;
         int current_fuel = val;
         int state = 0; 
@@ -53,6 +53,10 @@ void solve(int n,int x, vector<int>& nums) {
             else{
                 val++;
             }
+        }
+
+        else{
+            val++;
         }
     }
 
