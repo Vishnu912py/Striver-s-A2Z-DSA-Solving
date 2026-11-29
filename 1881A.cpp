@@ -3,23 +3,25 @@ using namespace std;
 
 void solve(int n,int m,string x,string s) {
     int flag = 0;
-    string temp = x;
-    int count =0;
+    int count =6;
+    int res =0;
 
     
-    while (temp.size() <= s.size() * 2) {
-    if (temp.find(s) != string::npos) {
-        cout << count << '\n';
-        return;
+    while (count--) {
+        if (x.find(s) != string::npos) {
+            flag=1;
+            break;
+        }
+
+        x += x;
+        res++;
     }
-
-    temp += temp;
-    count++;
-}
-
-cout << -1 << '\n';
-
-    cout << count << endl;
+    if(flag==0){
+        cout << -1 << endl;
+    }
+    else{
+        cout << res << endl;
+    }
 }
 
 int main() {
