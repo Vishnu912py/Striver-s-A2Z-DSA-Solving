@@ -1,13 +1,13 @@
 #include <iostream>
 using namespace std;
 
-void f(int cnt,int n){
+void f(int cnt){
     if(cnt < 1){
         return;
     }
 
 
-    f(cnt-1,n);
+    f(cnt-1);
     cout << cnt << endl;
     
     
@@ -20,7 +20,7 @@ int main(){
     cout << "Enter the number till which you want print: " << endl;
     cin >> num;
 
-    f(num,num);
+    f(num);
 
     return 0;
 }
