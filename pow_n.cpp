@@ -5,10 +5,11 @@ using namespace std;
 
 class Solution {
     long double power(long double x, long long exponent) {
+        // Base Case
         if (exponent == 0) {
             return 1;
         }
-
+        
         long double half = power(x, exponent / 2);
         if (exponent % 2 == 0) {
             return half * half;
